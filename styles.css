@@ -1084,3 +1084,14 @@ h2 .opt-tag { font-size: 14px; font-weight: 500; font-family: inherit; }
 .qf-ans { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 6px 0 10px; }
 .qf-ans select, .qf-ans input { margin-left: 6px; padding: 4px 8px; }
 .qf-keytag { font-size: 12px; color: #2e7d4f; background: #eaf6ee; border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+
+/* small line at the top of every page (Print step 2) */
+.rh-box{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.rh-box .lbl{font-weight:600}
+.rh-sample{font-size:12px;color:#777;border:1px dashed #ccc;border-radius:6px;padding:3px 8px}
+.rh-sample.off{text-decoration:line-through;opacity:.6}
+.pg-own input{width:100%}
+.pg-box .ps-grid{align-items:start}.pg-box .ps-grid>.fld{margin-top:0}
+/* page count note (Dania 2026-12-19: yellow box, to be clear) */
+.pg-count{display:flex;gap:10px;align-items:flex-start;border:2px solid #d4a514;background:#fff8db;color:#5c4400;border-radius:10px;padding:10px 14px;margin:10px 0 6px;font-size:13.5px;line-height:1.5}
+.pg-count b{color:#4a3700}.pg-count .pg-ic{font-size:17px;line-height:1.2;color:#b8860b;font-weight:700}
