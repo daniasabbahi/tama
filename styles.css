@@ -719,6 +719,7 @@ body.locked .side, body.locked .main, body.locked .scrim { display: none !import
 .who-bar { font-size: 12.5px; color: var(--soft); white-space: nowrap; }
 .who-bar a { color: var(--mauve-dark); }
 .who-trial { color: var(--ok); }
+#btn-logout { flex: none; }
 @media (max-width: 760px) { .who-bar { display: none; } }
 .gate[hidden] { display: none !important; }
 
@@ -1139,3 +1140,4 @@ h2 .opt-tag { font-size: 14px; font-weight: 500; font-family: inherit; }
 .qf-pic img { max-height: 90px; max-width: 200px; border: 1px solid var(--line, #e3dccf); border-radius: 4px; }
 .qf-scen { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; } .qf-scenbox { margin: 6px 0; padding: 8px; border: 1px dashed var(--mauve, #8a5a7f); border-radius: 8px; } .qx-scen { display: block; margin-top: 4px; font-size: 12px; } .qx-scen textarea { width: 100%; font-size: 12px; } .qx-newsc { margin-top: 4px; } .qx-onsc { margin-top: 4px; }
 .qb-list tr.qb-set td { background: var(--cream, #f8f4ee); font-size: 12.5px; color: var(--navy, #14365d); border-top: 2px solid var(--mauve, #8a5a7f); } .qb-list tr.qb-inset td:nth-child(n+3) { border-left: 0; } .qb-list tr.qb-inset td:first-child { border-left: 3px solid var(--mauve, #8a5a7f); }
+.eb-loose { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 10px; padding: 8px 12px; border: 1px solid #d9cbb5; border-radius: 8px; background: #fbf7ef; font-size: 14px; }
