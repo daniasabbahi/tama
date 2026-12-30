@@ -306,8 +306,6 @@ body.panel-open .fab-row { display: none; }
   .save-state { display: none; }
   .picker-row { flex-direction: column; }
   .tbl { font-size: 12px; }
-  .link-tbl col { width: auto !important; }
-  .link-tbl col:nth-child(3) { width: 26% !important; }
   .tbl th, .tbl td { padding-left: 4px; padding-right: 4px; }
   .clo-tbl, .clo-tbl tbody, .clo-tbl tr, .clo-tbl td { display: block; width: 100%; }
   .clo-tbl colgroup, .clo-tbl thead, .clo-tbl tr[hidden] { display: none; }
@@ -1293,3 +1291,11 @@ h2 .opt-tag { font-size: 14px; font-weight: 500; font-family: inherit; }
 .cll-ticks { display: grid; gap: 4px; margin: 8px 0; } .cll-ticks .tick-line { margin: 0; }
 .cll-step { border-top: 1px solid var(--sand); padding: 10px 0; } .cll-step b, .cll-step span { display: block; } .cll-step b { color: var(--navy); } .cll-step span { font-size: 13px; line-height: 1.5; margin-bottom: 6px; }
 #cll-qr { padding: 2px 0; } #cll-qr svg { display: block; width: 180px; height: 180px; background: #fff; border-radius: 8px; }
+
+/* SLOs linked to each CLO (Course setup), with the table styles it shares with Compare sections */
+.sec-x { overflow-x: auto; } .sec-t { min-width: 640px; } .sec-t td { padding: 8px 9px; vertical-align: middle; } .sec-t th { vertical-align: middle; padding: 8px 9px; } .sec-t th.ctr, .sec-t td.ctr { text-align: center; } .sec-t th small { display: block; font-weight: 500; font-size: 11px; color: var(--soft); }
+.sec-t tr.sec-all td, .sec-t td.sec-comb:not(.kpi-below) { background: var(--mauve-tint); font-weight: 700; color: var(--navy); }
+.sec-slo td { font-size: 12.5px; } .sec-slo td:not(.kpi-below) { background: #fcfbf8; } .sec-slo td:first-child { padding-inline-start: 24px; } .sec-slo td span { color: var(--soft); }
+.ct-h { position: relative; top: -3px; } .clo-tree { min-width: 0; } .clo-tree .sec-low { display: inline-block; } .clo-tree .ct-d, .clo-tree .ct-t { width: 68px; } .clo-tree .ct-n { width: 80px; } .clo-tree .ct-p { width: 88px; } .clo-tree th, .clo-tree td { overflow-wrap: break-word; word-break: normal; }
+@media (max-width: 760px) { .clo-tree .ct-d { width: 50px; } .clo-tree .ct-t { width: 46px; } .clo-tree .ct-n, .clo-tree .ct-p { width: 52px; } .clo-tree th, .clo-tree td { padding: 7px 3px; } .clo-tree th { font-size: 10.5px; } }
+.sec-low { background: #fde7cf; color: #8a4b00; font-weight: 700; padding: 2px 9px; border-radius: 6px; }
