@@ -1380,7 +1380,7 @@ body:has(#chat-wrap:not([hidden])) .toasts { bottom: auto; top: 60px; }   /* a n
 .sec-bar { display: flex; justify-content: space-between; gap: 10px 20px; flex-wrap: wrap; margin: 14px 0 12px; } .sec-bar > div { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; } .sec-bar b { font-size: 13px; color: var(--navy); margin-right: 4px; }
 .sec-ch { display: inline-flex; align-items: center; gap: 7px; min-height: 34px; padding: 0 13px; border: 1.5px solid var(--line); border-radius: 99px; background: #fff; font-size: 13px; font-weight: 500; cursor: pointer; } .sec-ch.on { border-color: var(--mauve); background: var(--mauve-tint); color: var(--mauve-dark); font-weight: 600; } .sec-ch input { accent-color: var(--mauve); margin: 0; }
 .sec-dl .btn { flex: none; } .sec-view { margin: 8px 0 0; }
-.share-add > .fld:nth-child(2) { flex: 0 0 250px; } .share-people:has(select) th:nth-child(2), .share-people:has(select) td:nth-child(2) { width: 250px; } .share-people select { width: 100%; }
+.share-people:has(select) th:nth-child(2), .share-people:has(select) td:nth-child(2) { width: 250px; } .share-people select { width: 100%; }
 
 /* The coordinator's Course Report and Course Specification (js/secdocs.js) */
 .sd-g { margin: 12px 0; align-items: start; } .sd-l { display: flex; justify-content: space-between; align-items: flex-end; gap: 8px; min-height: 18px; } .sd-g .sd-l { min-height: 36px; } .sd-tw { margin: 16px 0; }
@@ -1396,3 +1396,16 @@ body:has(#chat-wrap:not([hidden])) .toasts { bottom: auto; top: 60px; }   /* a n
 .qck .qck-t th { width: 170px; font-weight: 600; color: var(--navy); } .qck .qck-t ul { margin: 0; padding: 0; list-style: none; } .qck .qck-t li + li { margin-top: 5px; } .qck .qck-t li.big { font-weight: 600; color: #7c2d12; }
 .qck .qck-t tr:last-child > * { border-bottom: 0; } .qck .qck-ok { color: var(--ok); } .qck .note { margin: 8px 0; } .qck .row-btns { margin-top: 8px; } .qck-all { margin: 8px 0; }
 @media (max-width: 600px) { .qck .qck-t th, .qck .qck-t td { display: block; width: auto; } .qck .qck-t th { border-bottom: 0; padding-bottom: 0; } }
+/* the two roles of a shared course, side by side (Dania 2026-12-31) */
+.rl { border: 0; padding: 0; margin: 0 0 12px; max-width: 760px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto auto auto; column-gap: 12px; }
+.rl legend { padding: 0; margin-bottom: 6px; font-weight: 600; font-size: 12.5px; }
+.rl-c { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 8px; border: 1.5px solid var(--sand); border-radius: 12px; padding: 12px 14px; background: #fff; cursor: pointer; font-size: 13px; }
+.rl-c:hover { border-color: var(--mauve); } .rl-c:has(input:checked) { border-color: var(--mauve); background: #f6eef4; } .rl-c:has(input:focus-visible) { outline: 2px solid var(--mauve); outline-offset: 2px; }
+.rl-t { display: flex; align-items: center; gap: 8px; color: var(--navy); font-size: 14.5px; } .rl-t input { margin: 0; accent-color: var(--mauve); } .rl-t small { color: var(--soft); font-size: 12.5px; }
+.rl-p { display: block; } .rl-h { display: block; font-weight: 600; font-size: 12px; color: var(--soft); margin-bottom: 2px; }
+.rl-can, .rl-cant { list-style: none; margin: 0; padding: 0; } .rl-can li, .rl-cant li { position: relative; padding: 2px 0 2px 20px; line-height: 1.45; }
+.rl-can li::before { content: "✓"; position: absolute; left: 2px; color: #1f7a4d; font-weight: 700; } .rl-cant li::before { content: "✕"; position: absolute; left: 3px; color: var(--soft); }
+.share-send { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; } .share-send .note { margin: 0; }
+.rl-me { background: #fff; border: 1px solid var(--sand); border-radius: var(--radius); padding: 12px 18px; margin: 0 0 16px; font-size: 13px; } .rl-me summary { cursor: pointer; font-weight: 600; color: var(--navy); }
+.rl-me > div { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 10px; }
+@media (max-width: 640px) { .rl, .rl-me > div { grid-template-columns: 1fr; } .rl { grid-template-rows: none; row-gap: 10px; } .rl-c { grid-row: auto; grid-template-rows: none; } }
